@@ -1,0 +1,17 @@
+[fmt]
+# Maximum line length where formatter will try to wrap the line
+line_length = 120
+# Number of spaces per indentation level
+tab_width = 4
+# Print spaces between brackets
+bracket_spacing = true
+# Style of quotation marks
+quote_style = "double"
+
+[profile.default]
+fs_permissions = [
+    { access = "read", path = "./src" },
+    { access = "read", path = "./out" },
+    { access = "read-write", path = "./bytecodes" },
+    { access = "read-write", path = "./abi" }
+]
